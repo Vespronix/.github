@@ -28,7 +28,7 @@ We architect, build, and scale production-grade software systems, mobile applica
 ---
 
 ## Flagship Products & R&D
-- **VX-Voice-Studio** — Internal voice productivity suite featuring `vx-voice-input` (VX Voice Input) and `vx-live-translate` (VX Live Translate).
+- **VX-Voice-Studio** — Internal voice productivity suite featuring [`vx-voice-input`](https://github.com/Vespronix/vx-voice-input) (VX Voice Input) and `vx-live-translate` (VX Live Translate).
 
 ---
 
